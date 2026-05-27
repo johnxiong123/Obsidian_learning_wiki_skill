@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian 学习 Wiki 构建器"
+  short_description: "把学习资料整理成可追溯的 Obsidian 知识卡片。"
+  default_prompt: "使用 $obsidian-learning-wiki-builder，把我的课程笔记整理成可复用的 Obsidian 概念卡片。"
